@@ -29,7 +29,7 @@ Live at <https://asukatechnologies.github.io>.
 - `dando/dando-logo.svg` — the app icon with rounded corners (wordmark at 52% of the
   width, 5% corner radius), drawn with the app repo's `scripts/brand-geometry.mjs`
 - `dando/dando-icon.svg` — browser-tab icon, copied from the app repo's `brand/`
-- `fourchette/fourchette-logo.svg` — the Fourchette app icon (pedal harp tuner, in
+- `harpwell/harpwell-logo.svg` — the Harpwell app icon (pedal harp tuner, in
   development), shown on the home page's product card
 - `uprange/` — redirects to `dando/`, kept for links in older app builds
 - `styles.css` — shared stylesheet (light/dark via `prefers-color-scheme`)
